@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CampNest — Outdoor Gear Co.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div id="navPlaceholder"></div>
+
+<main>
+  <section class="hero" id="heroSection">
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Elevation 3,200m — CampNest co.</div>
+        <h1>Gear built for the last mile before the summit.</h1>
+        <p class="lede">Tents, packs, footwear, and cookware tested above the treeline. Nothing in this catalog has skipped a field trip.</p>
+        <div class="hero-ctas">
+          <a href="products.html" class="btn btn-primary">Shop All Gear</a>
+          <a href="about.html" class="btn btn-outline" style="border-color:var(--sand); color:var(--sand);">Our Story</a>
+        </div>
+      </div>
+      <div class="elevation-panel">
+        <div class="eyebrow" style="margin-bottom:14px;">Route log — Denali West Buttress</div>
+        <div class="elevation-row"><span>CampNest</span><span>2,194m</span></div>
+        <div class="elevation-row"><span>Camp 3</span><span>3,353m</span></div>
+        <div class="elevation-row"><span>Camp 4 (High)</span><span>5,240m</span></div>
+        <div class="elevation-row"><span>Summit</span><span>6,190m</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head">
+      <h2>Shop by Category</h2>
+      <a href="products.html" class="see-all">View all products →</a>
+    </div>
+    <div class="cat-grid" id="catGrid"></div>
+  </section>
+
+  <div class="wrap"><div class="contour-divider"></div></div>
+
+  <section class="section wrap">
+    <div class="section-head">
+      <h2>Latest Arrivals</h2>
+      <a href="products.html" class="see-all">View all →</a>
+    </div>
+    <div class="prod-grid" id="latestGrid"></div>
+  </section>
+
+  <section class="section wrap">
+    <div class="section-head"><h2>Why CampNest</h2></div>
+    <div class="features">
+      <div class="feature"><h3>Field-tested</h3><p>Every product spends a season on real expeditions before it reaches the catalog.</p></div>
+      <div class="feature"><h3>Free trail returns</h3><p>Used it once and it's not right? Send it back within 60 days, no questions.</p></div>
+      <div class="feature"><h3>Repair, not replace</h3><p>Our repair desk fixes zippers, seams, and poles for the life of the product.</p></div>
+      <div class="feature"><h3>Carbon-offset shipping</h3><p>Every order ships carbon-neutral, funded by our trail conservation partners.</p></div>
+    </div>
+  </section>
+</main>
+
+<div id="footerPlaceholder"></div>
+<button id="toTop" aria-label="Scroll to top">&#8593;</button>
+<div class="toast" id="toast"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/page-home.js"></script>
+</body>
+</html>

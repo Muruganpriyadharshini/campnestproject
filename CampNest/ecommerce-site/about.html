@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us — campNest</title>
+<link rel="preconnebct" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div id="navPlaceholder"></div>
+
+<main>
+  <div class="page-head wrap"><div class="breadcrumb"><a href="home.html">Home</a> / About Us</div></div>
+  <section class="section wrap">
+    <div class="about-hero">
+      <div>
+        <div class="eyebrow" style="color:var(--moss);">Founded 2014</div>
+        <h1 style="font-size:2.2rem;">We build gear by using it, not by focus-grouping it.</h1>
+        <p style="margin-top:18px; line-height:1.7; color:#444;">campNest started as a two-person repair bench fixing torn tents after a rough season in the Himalaya. A decade later, every product we sell has spent a full season with our test team before it's allowed on the shelf — because gear that fails at 4,000m isn't a design flaw, it's a safety problem.</p>
+      </div>
+      <div class="elevation-panel" style="background:var(--forest); color:var(--sand);">
+        <div class="eyebrow" style="margin-bottom:14px;">By the numbers</div>
+        <div class="elevation-row"><span>Years in the field</span><span>12</span></div>
+        <div class="elevation-row"><span>Products field-tested / year</span><span>40+</span></div>
+        <div class="elevation-row"><span>Repair desk turnaround</span><span>5 days</span></div>
+        <div class="elevation-row"><span>Countries shipped to</span><span>18</span></div>
+      </div>
+    </div>
+
+    <div class="contour-divider" style="margin:56px 0 40px;"></div>
+    <div class="section-head"><h2>What We Stand For</h2></div>
+    <div class="features">
+      <div class="feature"><h3>Tested, not marketed</h3><p>No product ships until it's failed on a mountain and been fixed.</p></div>
+      <div class="feature"><h3>Repair over replace</h3><p>We'd rather mend your gear for ten years than sell you a new one every two.</p></div>
+      <div class="feature"><h3>Honest sizing</h3><p>What fits on the model fits on you — our size charts are drawn from real returns data.</p></div>
+    </div>
+
+    <div class="contour-divider" style="margin:56px 0 40px;"></div>
+    <div class="section-head"><h2>From the Trail</h2></div>
+    <div class="testi-grid">
+      <div class="testimonial"><p>"The Ridgeline held through a night of sideways rain on the Annapurna circuit without a single drip."</p><div class="who">— R. Menon, thru-hiker</div></div>
+      <div class="testimonial"><p>"My Traverse boots are on their third resole. Still the only boot I trust above the treeline."</p><div class="who">— A. Fernandes, mountain guide</div></div>
+      <div class="testimonial"><p>"Customer support walked me through a zipper repair over video call instead of just selling me a new pack."</p><div class="who">— S. Iyer, weekend backpacker</div></div>
+    </div>
+  </section>
+</main>
+
+<div id="footerPlaceholder"></div>
+<button id="toTop" aria-label="Scroll to top">&#8593;</button>
+<div class="toast" id="toast"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/store.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', ()=> initChrome('about.html'));
+</script>
+</body>
+</html>

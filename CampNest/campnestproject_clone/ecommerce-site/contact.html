@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — CampNest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div id="navPlaceholder"></div>
+
+<main>
+  <div class="page-head wrap"><div class="breadcrumb"><a href="home.html">Home</a> / Contact Us</div></div>
+  <section class="section wrap">
+    <div class="contact-layout">
+      <div>
+        <h2 style="margin-bottom:20px;">Get in Touch</h2>
+        <div class="info-row"><span class="label">Address</span><span>mainroad, Chennai, Tamil Nadu 000000</span></div>
+        <div class="info-row"><span class="label">Phone</span><span>+91 1234567895</span></div>
+        <div class="info-row"><span class="label">Email</span><span>supportcampnest@gmail.com</span></div>
+        <div class="info-row"><span class="label">Hours</span><span>Mon–Sat, 10am–7pm IST</span></div>
+      </div>
+      <div>
+        <h2 style="margin-bottom:20px;">Send a Message</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="field" data-field="name"><label>Name</label><input name="name" type="text" placeholder="Your name"><span class="err-msg">Please enter your name.</span></div>
+            <div class="field" data-field="email"><label>Email</label><input name="email" type="email" placeholder="you@example.com"><span class="err-msg">Enter a valid email address.</span></div>
+          </div>
+          <div class="field" data-field="subject"><label>Subject</label><input name="subject" type="text" placeholder="How can we help?"><span class="err-msg">Please enter a subject.</span></div>
+          <div class="field" data-field="message"><label>Message</label><textarea name="message" rows="5" placeholder="Tell us more..."></textarea><span class="err-msg">Message should be at least 10 characters.</span></div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Form</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="footerPlaceholder"></div>
+<button id="toTop" aria-label="Scroll to top">&#8593;</button>
+<div class="toast" id="toast"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/page-contact.js"></script>
+</body>
+</html>

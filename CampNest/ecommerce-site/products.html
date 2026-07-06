@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Products — CampNest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div id="navPlaceholder"></div>
+
+<main>
+  <div class="page-head wrap">
+    <div class="breadcrumb"><a href="home.html">Home</a> / Products</div>
+    <h1 style="font-size:2rem;">All Products</h1>
+  </div>
+  <section class="section wrap">
+    <div class="products-layout">
+      <aside class="filter-box">
+        <h4>Category</h4>
+        <div id="catFilterList"></div>
+        <div class="contour-divider" style="margin:16px 0;"></div>
+        <h4>Price Range</h4>
+        <div class="price-range">
+          <input type="range" id="priceSlider" min="1000" max="30000" step="500" value="30000" oninput="document.getElementById('priceLabel').textContent=fmt(this.value)" onchange="applyProductFilter()">
+          <div class="price-vals"><span>₹1,000</span><span id="priceLabel">₹30,000</span><span>₹30,000</span></div>
+        </div>
+      </aside>
+      <div>
+        <p style="font-size:0.85rem; color:#666; margin-bottom:18px;" id="resultCount"></p>
+        <div id="productListArea"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="footerPlaceholder"></div>
+<button id="toTop" aria-label="Scroll to top">&#8593;</button>
+<div class="toast" id="toast"></div>
+
+<script src="assets/data.js"></script>
+<script src="assets/store.js"></script>
+<script src="assets/page-products.js"></script>
+</body>
+</html>
